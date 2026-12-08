@@ -83,9 +83,11 @@
       <p>A fast enemy on roller skates. It keeps its distance from the player and closes in only to land a quick glancing strike. The Viking and Will can hardly catch it, but the Aztec can defeat it at range.</p>
 
       <h2>Boss Fight</h2>
-      <p>Implementation of the game's boss encounter: a fight across three phases, with all three worlds available to the player throughout. I built each phase with its animations, VFX, and SFX in place, then iterated with the design, animation, and audio teams on the pacing, the transitions between phases, and the scripted beats that frame the fight.</p>
-      <p>The first phase forces the player to switch characters. For example, in Will's world the boss draws a pistol, which in the other worlds becomes a crossbow that takes him a long time to load. The player can use that time to stun him with a hit from the Aztec's boomerang.</p>
-      <p>The first two phases of the boss fight, each with its own set of boss abilities. In the third phase, the boss fights as a regular melee enemy.</p>
+      <p>Design, prototyping, implementation, tuning, and polish of the game's boss encounter: a fight across three phases, each with its own rule for switching between worlds. The boss's behavior is built with State Tree and EQS, and its abilities with GAS. I built each phase with its animations, VFX, and SFX in place, then iterated with the design, animation, and audio teams on the pacing and the transitions between phases.</p>
+      <p>In the first phase the player switches freely, and switching is the key. For example, in Will's world the boss draws a pistol, which in the other worlds becomes a crossbow that takes him a long time to load. The player can use that time to stun him with a hit from the Aztec's boomerang.</p>
+      <p>In the second phase the boss takes control of the switching: he throws the player into another world, and the player can't switch back. Instead, they turn that world's environment against him: as the Aztec, dropping hanging hazards on his head with the boomerang; as the Viking, kicking columns onto him.</p>
+      <p>In the third phase the boss fights as a fast, hard-hitting melee enemy, and each character has a different answer: keep your distance as the Aztec, block as the Viking, or dodge and strike from behind as Will.</p>
+      <p>The first two phases of the boss fight, each with its own set of boss abilities.</p>
       <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/mi5ttHNdzlM?rel=0&enablejsapi=1" title="Tenet of the Spark — Boss Fight" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
 
       <h2>Combat Environment</h2>
