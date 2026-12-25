@@ -148,11 +148,16 @@
       <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/wEpGQVg4qwI?rel=0&enablejsapi=1" title="Tenet of the Spark — Narrative Object" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
 
       <h2>Camera Modes</h2>
-      <p>Implementation and tuning of the game's camera modes to support the cinematic presentation. This included handing control between gameplay and scripted moments, and keeping the framing readable during timeline switches.</p>
+      <p>I built and tuned the game's third-person camera modes to support the cinematic presentation. This included handing control between gameplay and scripted moments, and keeping the framing readable during timeline switches.</p>
       <ul>
-        <li>Fixed / static camera</li>
-        <li>Narrow space camera</li>
+        <li>Side camera that follows the player along a spline</li>
+        <li>Fixed camera</li>
+        <li>Restricted camera for narrow corridors and story moments</li>
+        <li>Traversal and ability cameras</li>
+        <li>Camera shakes</li>
       </ul>
+      <p>In narrow corridors and in certain story moments, the camera's rotation is limited. For side-view sections, the camera moves along a spline and follows the player.</p>
+      <p>I also worked on the transitions between modes and on collision handling.</p>
 
       <h2>Cross-functional Collaboration and Technical Support</h2>
       <p>For each feature I maintained close communication with the design, animation, audio, art, and engineering teams, taking it from conception to a shippable state and making sure gameplay elements were fun, polished, technically correct, and optimized. Alongside this I supported the technical game design needs of the project and acted as the bridge between the gameplay design and engineering teams — translating design intent into technical requirements, and engine constraints back into terms designers could work with.</p>
